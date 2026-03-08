@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block title %}لوحة التحكم - مدارس الأرتقاء{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2 class="card-title">لوحة التحكم</h2>
+    
+    <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+        <div class="stat-card blue">
+            <h3>عدد الطلاب</h3>
+            <div class="value">{{ stats.students }}</div>
+        </div>
+        
+        <div class="stat-card red">
+            <h3>الأقساط المستحقة</h3>
+            <div class="value">{{ stats.pending_payments }}</div>
+            <p style="font-size: 0.9rem; color: #999; margin-top: 0.5rem;">د.ع</p>
+        </div>
+        
+        <div class="stat-card green">
+            <h3>الأقساط المدفوعة</h3>
+            <div class="value">{{ stats.paid_payments }}</div>
+            <p style="font-size: 0.9rem; color: #999; margin-top: 0.5rem;">د.ع</p>
+        </div>
+        
+        <div class="stat-card yellow">
+            <h3>سجلات الحضور</h3>
+            <div class="value">{{ stats.attendance_records }}</div>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <h2 class="card-title">مرحباً بك</h2>
+    <p>أهلاً وسهلاً في نظام إدارة مدارس الأرتقاء الأهلية</p>
+    <p style="margin-top: 1rem; color: #666;">استخدم القائمة الجانبية للتنقل بين الأقسام المختلفة</p>
+</div>
+{% endblock %}
